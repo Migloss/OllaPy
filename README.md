@@ -36,7 +36,7 @@ powered by Ollama and built with Streamlit.
 Clone the repository:
 
 ```bash
-git clone https://github.com/Miglos/OllaPy.git
+git clone https://github.com/Migloss/OllaPy.git
 cd OllaPy
 ```
 
