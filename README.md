@@ -11,7 +11,7 @@ powered by Ollama and built with Streamlit.
 
 ## Preview
 
-![OllaPy interface](<img width="1847" height="895" alt="screenshot" src="https://github.com/user-attachments/assets/e2058db0-9da0-48b5-9759-9a5c0f2c2f42" />)
+![OllaPy interface](<img width="1847" height="895" alt="screenshot" src="https://github.com/user-attachments/assets/55fa2c00-fbfd-4cd8-9de0-695cc12f0539" />)
 
 ## Features
 
