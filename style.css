@@ -1,0 +1,133 @@
+.block-container {
+    max-width: 1000px;
+    padding-top: 2rem;
+}
+
+.stButton > button {
+    border-radius: 12px;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background-color: #7c5cfc;
+    color: white;
+}
+
+[data-testid="stChatMessage"] {
+    border-radius: 16px;
+    padding: 16px;
+    background-color: transparent;
+}
+
+[data-testid="stHeader"] {
+    background-color: transparent;
+}
+
+[data-testid="stChatInput"] {
+    border-radius: 24px;
+    background-color: #242429;
+}
+
+[data-testid="stChatInput"] button {
+    border-radius: 50%;
+    transition: all 0.2s ease;
+}
+
+[data-testid="stChatInput"] button:hover {
+    background-color: #3f3f46;
+}
+
+[data-testid="stChatInput"] textarea {
+    font-size: 16px;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #1e1e22;
+    border-right: 1px solid #303036;
+}
+
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {
+    gap: 8px;
+}
+
+[data-testid="stSidebar"] .stButton button {
+    justify-content: flex-start;
+    text-align: left;
+    border-radius: 8px;
+    min-height: 38px;
+    padding: 8px 12px;
+    transition: background-color 0.15s ease;
+}
+
+[data-testid="stSidebar"] button[kind="primary"] {
+    background-color: #7c5cfc;
+    border: none;
+    color: white;
+}
+
+.st-key-chat_history button {
+    background-color: transparent;
+    border: none;
+    color: #d4d4d8;
+}
+
+.st-key-chat_history button:hover {
+    background-color: #2e2e35;
+    color: white;
+    transform: none;
+}
+
+.st-key-chat_history button[kind="primary"] {
+    background-color: #383340;
+    border-left: 3px solid #9b87ff;
+    color: white;
+}
+
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
+    color: #92929e;
+    letter-spacing: 0.5px;
+}
+
+[data-testid="stSidebar"] hr {
+    margin: 8px 0;
+    border-color: #38383f;
+}
+
+[data-testid="stSidebar"] [data-baseweb="select"] > div {
+    border-radius: 8px;
+    background-color: #29292f;
+}
+
+[data-testid="stSidebar"] .stButton button[kind="primary"] {
+    transition: all 0.2s ease;
+}
+
+[data-testid="stSidebar"] .stButton button[kind="primary"]:hover {
+    background-color: #9278ff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(124, 92, 252, 0.25);
+    color: white;
+}
+
+[data-testid="stSidebar"] .stButton button[kind="primary"]:active {
+    transform: scale(0.97);
+}
+
+.st-key-sidebar_footer {
+    position: absolute;
+    bottom: 20px;
+    left: 16px;
+    right: 16px;
+    width: auto;
+    padding-top: 12px;
+    border-top: 1px solid #38383f;
+    background-color: #1e1e22;
+}
+
+.st-key-sidebar_footer [data-testid="stVerticalBlock"] {
+    gap: 4px;
+}
+
+.st-key-sidebar_footer p {
+    font-size: 13px;
+}

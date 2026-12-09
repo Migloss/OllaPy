@@ -1,0 +1,23 @@
+# Virtual environments
+openwebui-env/
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.webui_secret_key
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
